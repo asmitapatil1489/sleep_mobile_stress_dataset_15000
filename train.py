@@ -55,7 +55,8 @@ preprocessor = ColumnTransformer([
 model = Pipeline([
     ("preprocessor", preprocessor),
     ("regressor", RandomForestRegressor(
-        n_estimators=300,
+        n_estimators=50,
+        max_depth=12,
         random_state=42,
         n_jobs=-1
     ))
